@@ -14,7 +14,9 @@ Está escrito para estudiantes de Datos y Sistemas y para profesionales de cualq
 
 - **Menú izquierdo:** un algoritmo por fila del cheatsheet, agrupados por familia.
 - **Pestañas:** las 8 columnas del cheatsheet. Al cambiar de algoritmo la pestaña se mantiene: así puedes comparar, por ejemplo, los *Contras* de todos.
-- **Fórmula / lógica:** un ejemplo con números, la fórmula y un simulador para tocar.
+- **Tipo:** la explicación inicial y el simulador para explorar el algoritmo. **Fórmula / lógica:** un ejemplo con números, la fórmula y un acceso directo a la simulación.
+- **Contras:** qué puede fallar y qué revisar. **Cuándo no usarlo:** cuándo cambiar de candidato, con alternativas y el motivo para compararlas.
+- **Resumen del algoritmo:** una consulta rápida desplegable, sin repetirla antes de cada explicación.
 - **Ejemplo real:** un ejercicio breve de Python que corre en tu navegador y puedes editar. También está en un [notebook de Colab](https://colab.research.google.com/github/stivenson/stivenson.github.io/blob/main/notebooks/algoritmos-ml.ipynb) (un cuaderno de Python que corre gratis en la nube de Google).
 - Cada combinación tiene su propio enlace: copia la URL para compartir, por ejemplo, «KNN › Contras».
 

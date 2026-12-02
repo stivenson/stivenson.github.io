@@ -50,6 +50,16 @@ La autorización incluye ajustar la OVA cuando sea necesario para clarificar los
 - Guía de elección: actualizada; fichas compartidas y distinción entre hiperparámetro, parámetro aprendido y control didáctico integradas.
 - Pendiente de revisión individual: agrupamiento jerárquico, PCA, CNN, RNN, Transformer y autoencoders.
 
+### Lectura y síntesis — integración para publicación del 2 de diciembre de 2026
+
+- Integrada sobre `154d72e`, conservando las revisiones de simulaciones, hiperparámetros, ejercicios y notebooks ya publicadas. Preparada en una copia aislada para no incluir cambios locales de otras páginas.
+- Resumen existente plegado; retirada la frase repetida del cheatsheet en cada pestaña. Explicación antes de la OVA y acceso desde Fórmula y Contras a su ubicación real.
+- Contras y Cuándo no usarlo condensadas para los 17 algoritmos. Cada alternativa incluye el motivo de comparación. Se conservan las explicaciones recientes de las OVAs en los desplegables.
+- Texto principal de 16 px, interlineado de 1.7 y ancho de lectura de hasta 72ch. Pestañas en filas en escritorio; selección visible en móvil y al redimensionar. Comprobadas en navegador las alternativas, la navegación hacia Tipo, los controles actuales y el ancho móvil sin desbordamiento.
+- TypeScript y compilación de producción comprobados. Se añade un recorrido de las ocho pestañas de cada uno de los 17 algoritmos, verificando acceso a simulación, alternativas y editor Python.
+- La suite amplia detectó ocho casos de enlaces de glosario perdidos al condensar, corregidos antes de publicar. Otros 28 fallos se reprodujeron sin estos cambios sobre `154d72e`: 10 de animación (Transformer y jerárquico), 5 expectativas antiguas de ubicación de OVA, 9 de puntuación y 4 de cifras antiguas de ejercicios Python. Se conservan como deuda previa; no se presenta la suite completa como aprobada.
+- La publicación incluye solo estas fuentes y pruebas, esta nota, el índice y los assets generados. La corrección de comentario CSS de la copia local ya estaba resuelta en remoto; no se duplica.
+
 ### Naive Bayes — revisión individual del 20 de octubre de 2026
 
 - Revisadas las ocho pestañas: condiciones de uso, variantes, límites de las probabilidades y explicación visible de alpha, fit_prior, class_prior y ngram_range.
