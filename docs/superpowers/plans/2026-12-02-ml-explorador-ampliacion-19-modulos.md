@@ -385,14 +385,14 @@ No se fija una fecha de finalización antes de cerrar 0–1: la deuda previa, la
 - [x] Comprobar las ocho pestañas y términos requeridos en los 19 módulos y variantes mediante pruebas de contenido; validar visualmente los módulos nuevos y una variante en escritorio.
 - [x] Inspeccionar visualmente controles, legibilidad, leyenda y cambios de la animación Isolation Forest en navegador local.
 - [x] Cerrar suite completa: 74 archivos / 1389 pruebas pasan. TypeScript, `git diff --check`, verificación Pyodide de los 19 ejercicios y build de producción pasan; el build verifica todos los assets del índice.
-- [ ] Publicar cuando la ejecución y la publicación de esta ampliación estén autorizadas.
-- [ ] Verificar la URL pública, guardar evidencia y registrar el commit final.
+- [x] Publicar con autorización explícita: commit `832c80e` enviado a `origin/main`.
+- [x] Verificar la versión publicada con una URL de caché renovada: 19 módulos, selector de variantes, GMM y HDBSCAN cargan desde GitHub Pages.
 
 La compilación advierte que la configuración ya existente escribe `outDir` en la raíz, superpuesta con `publicDir`, y que el chunk `ArticleDetail` supera 500 kB. El build termina con éxito y `scripts/update-index.js` comprueba los cuatro assets de entrada. No se cambió la estrategia de build en este alcance.
 
 ## 14. Publicación y reversión
 
-La autorización recibida cubre la implementación del plan en la rama aislada. No incluye la publicación de la ampliación; se revisará el resultado y se solicitará autorización para publicar solo cuando el paquete esté completo y verificable.
+La autorización explícita del usuario cubre la publicación. El commit `832c80ea57faa24b631c2b28a980c2a5491e1b05` se envió como avance rápido a `origin/main`; la base remota era la misma que la rama de implementación.
 
 Procedimiento previsto, compatible con el workflow del portafolio:
 
@@ -454,4 +454,4 @@ Fuentes técnicas principales, enlazadas junto a las decisiones que sustentan:
 - [HDBSCAN en scikit-learn 1.6](https://scikit-learn.org/1.6/modules/generated/sklearn.cluster.HDBSCAN.html).
 - [HistGradientBoostingClassifier en scikit-learn 1.6](https://scikit-learn.org/1.6/modules/generated/sklearn.ensemble.HistGradientBoostingClassifier.html).
 
-La implementación y su validación técnica están completas en la rama aislada. Pyodide 0.27.7 / scikit-learn 1.6.1 ejecuta los 19 ejercicios con salidas esperadas; el chequeo de tipos, los 1389 tests y la compilación de producción pasan. Se revisó visualmente la legibilidad y la interacción de los módulos nuevos en escritorio. Queda pendiente la revisión móvil final y, con autorización separada, publicar y comprobar la URL pública. El árbol original no se modificó, ni se creó commit, push o deploy.
+La implementación se publicó en GitHub Pages con el commit `832c80e`. Pyodide 0.27.7 / scikit-learn 1.6.1 ejecuta los 19 ejercicios con salidas esperadas; el chequeo de tipos, los 1389 tests y la compilación de producción pasan. Se revisó la legibilidad y la interacción de los módulos nuevos en escritorio. La URL con parámetro de caché carga los 19 módulos, GMM, la variante HDBSCAN y el selector por histogramas. En la URL sin parámetro, el navegador embebido aún recibió una copia anterior de `index.html`; renovar la caché del navegador permite cargar el build publicado. El árbol original con cambios ajenos no se modificó.
