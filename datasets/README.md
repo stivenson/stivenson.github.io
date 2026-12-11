@@ -1,10 +1,10 @@
 # Datasets
 
-Datos usados por el artículo [De la retina al tensor](https://stivenson.github.io/#/articles/imagen-a-tensor-cnn-glaucoma).
-
-Todo lo que hay aquí se redistribuye bajo **CC BY 4.0**, la misma licencia con la que
-lo publicaron sus autores. La atribución de abajo es obligatoria: si reutilizas estos
-archivos, cita a los autores originales, no a este repositorio.
+Este README documenta los datos de retina usados por el artículo
+[De la retina al tensor](https://stivenson.github.io/#/articles/imagen-a-tensor-cnn-glaucoma).
+La licencia **CC BY 4.0** y las atribuciones de abajo aplican a los materiales de
+ACRIMA identificados aquí; no asignan una licencia a todos los archivos de esta
+carpeta.
 
 ---
 
@@ -34,6 +34,15 @@ Las imágenes se recogieron en FISABIO Oftalmología Médica (Valencia, España)
 consentimiento previo de los pacientes y conforme a la Declaración de Helsinki, y
 fueron anotadas por especialistas en glaucoma. Vienen ya recortadas alrededor del
 disco óptico.
+
+## Otros archivos de esta carpeta
+
+- `medir_atajos.py`: calcula clasificadores simples sobre ancho, tamaño de archivo y
+  color medio para una carpeta de imágenes ACRIMA. Requiere `numpy` y `Pillow`; se
+  ejecuta con `python medir_atajos.py <carpeta_con_imagenes>`.
+- `promedios_estudiantes_unisimon.csv`: CSV independiente de promedios académicos; no
+  forma parte del conjunto ACRIMA ni está cubierto por la atribución CC BY 4.0 descrita
+  arriba. La fuente y las condiciones de uso de este CSV deben documentarse aparte.
 
 ---
 
