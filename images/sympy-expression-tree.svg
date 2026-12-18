@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" role="img" aria-labelledby="diagram-title diagram-description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" role="img" aria-labelledby="diagram-title diagram-description">
   <title id="diagram-title">Árbol de expresión para w al cuadrado menos cuatro w más cinco</title>
   <desc id="diagram-description">El nodo raíz Add, que representa una suma, tiene tres ramas: Pow con Symbol w e Integer 2, Mul con Integer menos 1, Integer 4 y Symbol w, e Integer 5.</desc>
   <defs>
@@ -16,38 +16,38 @@
   </defs>
 
   <rect x="1" y="1" width="818" height="428" rx="18" fill="url(#panel)" stroke="#31435a" stroke-width="2"/>
-  <text x="410" y="30" text-anchor="middle" class="label">Fórmula: w² − 4w + 5</text>
+  <text x="460" y="30" text-anchor="middle" class="label">Fórmula: w² − 4w + 5</text>
 
-  <path class="edge" d="M410 105 V145 M160 145 H660 M160 145 V187 M410 145 V187 M660 145 V187"/>
-  <path class="edge" d="M160 249 V286 M105 286 H215 M105 286 V326 M215 286 V326"/>
-  <path class="edge" d="M410 249 V286 M325 286 H495 M325 286 V326 M410 286 V326 M495 286 V326"/>
+  <path class="edge" d="M460 105 V145 M180 145 H810 M180 145 V187 M540 145 V187 M810 145 V187"/>
+  <path class="edge" d="M180 249 V286 M110 286 H250 M110 286 V326 M250 286 V326"/>
+  <path class="edge" d="M540 249 V286 M405 286 H675 M405 286 V326 M540 286 V326 M675 286 V326"/>
 
-  <rect x="340" y="49" width="140" height="56" rx="15" fill="#176778" stroke="#51d7df" stroke-width="2"/>
-  <text x="410" y="84" text-anchor="middle" class="root-text">Add · suma</text>
+  <rect x="390" y="49" width="140" height="56" rx="15" fill="#176778" stroke="#51d7df" stroke-width="2"/>
+  <text x="460" y="84" text-anchor="middle" class="root-text">Add · suma</text>
 
-  <rect x="65" y="187" width="190" height="62" rx="14" fill="#25345b" stroke="#9489fa" stroke-width="2"/>
-  <text x="160" y="225" text-anchor="middle" class="node-text">Pow · potencia</text>
+  <rect x="75" y="187" width="210" height="62" rx="14" fill="#25345b" stroke="#9489fa" stroke-width="2"/>
+  <text x="180" y="225" text-anchor="middle" class="node-text">Pow · potencia</text>
 
-  <rect x="305" y="187" width="210" height="62" rx="14" fill="#25345b" stroke="#9489fa" stroke-width="2"/>
-  <text x="410" y="225" text-anchor="middle" class="node-text">Mul · multiplicación</text>
+  <rect x="415" y="187" width="250" height="62" rx="14" fill="#25345b" stroke="#9489fa" stroke-width="2"/>
+  <text x="540" y="225" text-anchor="middle" class="node-text">Mul · multiplicación</text>
 
-  <rect x="565" y="187" width="190" height="62" rx="14" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
-  <text x="660" y="225" text-anchor="middle" class="node-text">Integer(5)</text>
+  <rect x="740" y="187" width="140" height="62" rx="14" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
+  <text x="810" y="225" text-anchor="middle" class="node-text">Integer(5)</text>
 
-  <rect x="45" y="326" width="120" height="58" rx="12" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
-  <text x="105" y="361" text-anchor="middle" class="leaf-text">Symbol("w")</text>
+  <rect x="45" y="326" width="130" height="58" rx="12" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
+  <text x="110" y="361" text-anchor="middle" class="leaf-text">Symbol("w")</text>
 
-  <rect x="155" y="326" width="120" height="58" rx="12" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
-  <text x="215" y="361" text-anchor="middle" class="leaf-text">Integer(2)</text>
+  <rect x="185" y="326" width="130" height="58" rx="12" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
+  <text x="250" y="361" text-anchor="middle" class="leaf-text">Integer(2)</text>
 
-  <rect x="270" y="326" width="110" height="58" rx="12" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
-  <text x="325" y="361" text-anchor="middle" class="leaf-text">Integer(-1)</text>
+  <rect x="340" y="326" width="130" height="58" rx="12" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
+  <text x="405" y="361" text-anchor="middle" class="leaf-text">Integer(-1)</text>
 
-  <rect x="355" y="326" width="110" height="58" rx="12" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
-  <text x="410" y="361" text-anchor="middle" class="leaf-text">Integer(4)</text>
+  <rect x="475" y="326" width="130" height="58" rx="12" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
+  <text x="540" y="361" text-anchor="middle" class="leaf-text">Integer(4)</text>
 
-  <rect x="440" y="326" width="110" height="58" rx="12" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
-  <text x="495" y="361" text-anchor="middle" class="leaf-text">Symbol("w")</text>
+  <rect x="610" y="326" width="130" height="58" rx="12" fill="#303d50" stroke="#7d91aa" stroke-width="2"/>
+  <text x="675" y="361" text-anchor="middle" class="leaf-text">Symbol("w")</text>
 
-  <text x="410" y="411" text-anchor="middle" class="label">Cada caja representa una parte que SymPy puede inspeccionar y transformar.</text>
+  <text x="460" y="411" text-anchor="middle" class="label">Cada caja representa una parte que SymPy puede inspeccionar y transformar.</text>
 </svg>
