@@ -15,7 +15,7 @@
     </style>
   </defs>
 
-  <rect x="1" y="1" width="818" height="428" rx="18" fill="url(#panel)" stroke="#31435a" stroke-width="2"/>
+  <rect x="1" y="1" width="918" height="428" rx="18" fill="url(#panel)" stroke="#31435a" stroke-width="2"/>
   <text x="460" y="30" text-anchor="middle" class="label">Fórmula: w² − 4w + 5</text>
 
   <path class="edge" d="M460 105 V145 M180 145 H810 M180 145 V187 M540 145 V187 M810 145 V187"/>
